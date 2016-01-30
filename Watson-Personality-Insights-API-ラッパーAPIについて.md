@@ -21,3 +21,8 @@ https://personality-insights.herokuapp.com/personality/insights
 http://bathtimefish.github.io/web-and-car-hackathon/examples/watsontest.html
 
 jQueryでラッパーAPIにアクセスし結果を取ってくるサンプルです。
+
+# APIを蹴るときの注意事項
+
+Bluemix無料枠の制限でPersonality Insightsは100コール/月らしいです。
+開発中に蹴りすぎるとover quotaになってアクセスできなくなるのでサンプルのオブジェクトを一度取ってそれを使い回す開発をおすすめします。
